@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Appstate Backup
+Comment=Back up installed app lists
+Exec=appstate-backup
+Icon=appstate-backup
+Categories=Utility;
+Terminal=false
+StartupNotify=true
